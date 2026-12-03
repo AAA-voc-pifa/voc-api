@@ -16,11 +16,22 @@ fastapi dev
 API 文档: 浏览器打开 http://127.0.0.1:20001/docs
 
 ## Deploy with docker
+
 ```sh
-docker build -t my-voc .
-docker run --rm \
+docker run \
 	-p 127.0.0.1:20001:80 \
 	-e MONGODB_URI='' \
 	-e AUTHENTICATION=123456 \
-	my-voc
+	ghcr.io/aaa-voc-pifa/voc-api:latest
+```
+
+更新版本:
+```sh
+docker pull ghcr.io/aaa-voc-pifa/voc-api:latest
+docker stop <容器名或ID>
+docker run \
+	-p 127.0.0.1:20001:80 \
+	-e MONGODB_URI='' \
+	-e AUTHENTICATION=123456 \
+	ghcr.io/aaa-voc-pifa/voc-api:latest
 ```
