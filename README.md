@@ -13,7 +13,7 @@ export MONGODB_URI='mongodb://127.0.0.1:27017/my-voc'
 fastapi dev
 ```
 
-API 文档: 浏览器打开 http://127.0.0.1:20001/docs
+API 文档: 浏览器打开 http://127.0.0.1:8000/docs
 
 ## Deploy with docker
 
